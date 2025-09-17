@@ -44,6 +44,7 @@ const anotherarry =  [1,3,6, 9, [2, 4, 5], 7, [8, 9]]
 const realarray = anotherarry.flat(Infinity) // flat
 console.log(realarray);
 
+console.log(anotherarry[5][1]);
 
 
 
